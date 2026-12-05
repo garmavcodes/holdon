@@ -10,6 +10,39 @@ Scammers in India are increasingly using AI voice cloning—trained on just a fe
 
 **Hold On** targets **Stage 02: The Hook**—the exact moment when panic is highest and before any money or data leaves the victim's phone.
 
+
+## How It Works (User Guide)
+
+### Step 1: One-time setup (optional, done calmly)
+Tap **"Set up family safe word"** on the home screen and add:
+- **Trusted contact**: name and WhatsApp number of a family member
+- **Family safe word**: a word only real family members know
+
+Both are saved only on the user's own phone. Nothing is sent to any server, and the app works fully without setup.
+
+### Step 2: When a suspicious call comes
+Tap the big red button: **"Someone who sounds like my family is asking for money"**.
+The app immediately speaks aloud: *"Stop. Do not send money yet."*
+
+### Step 3: Answer three Yes/No questions
+1. Are they asking for money urgently?
+2. Did they say not to tell anyone?
+3. Is it an unknown number, or do they say their phone is lost or broken?
+
+### Step 4: Get calm, clear guidance
+The app explains in simple spoken and written words why the call looks risky, and starts a **60-second Quick Verify timer**.
+
+### Step 5: Verify and act
+| Action | What it does |
+|---|---|
+| Ask the safe word | Shows the saved safe word, or suggests a private question only the real person can answer |
+| Hang up and call back | Guides the user to call the person on their saved number |
+| Alert my family | Opens WhatsApp with a pre-filled message to the trusted contact |
+| Call 1930 | One-tap call to the national cybercrime helpline, plus a link to cybercrime.gov.in |
+
+### Step 6: If it really was them
+Tap **"I verified, it's really them"**. Warnings are hidden, and the app reminds the user to confirm payment details on the saved number before sending money. Real emergencies are never blocked.
+
 ## Target Users
 
 - **Elderly parents** receiving a frightening call that sounds exactly like their child.
